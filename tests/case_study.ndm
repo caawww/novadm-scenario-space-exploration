@@ -1,0 +1,24 @@
+
++ [subject: structural_element = windows]
+ - [feature: windows_glazing = (keep_double; replace_triple)]
+
++ [subject: structural_element = outer_doors]
+ - [feature: outer_doors_replacement = (keep_current; replace)]
+ - [feature: outer_doors_material = (keep_current; replace_to_wood)]
+
++ [subject: structural_element = facade]
+ - [feature: facade_surface = (keep_current; paint)]
+ - [feature: facade_insulation = (keep_current; add_insulation)]
+ - []
+  + [approach: replace_brick_facade]
+  + [approach: keep_current_brick_facade]
+   - [feature: brick_replacement = (0%; 7.5%; 15%; 30%)]
+
++ [subject: structural_element = roof]
+ - [feature: roof_replacement = (keep_current; replace)]
+ - [feature: roof_insulation = (keep_current; add_insulation)]
+
++ [subject: structural_element = ground_floor]
+ - [feature: ground_floor_replacement = (keep_current; replace)]
+ - [feature: ground_floor_insulation = (keep_current; add_insulation)]
+

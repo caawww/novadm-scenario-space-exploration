@@ -1,0 +1,215 @@
+_attributes:
+  cost_eur: { mode: sum }
+  duration_days: { mode: max }
+  co2_kg: { mode: sum }
+  label: { mode: collect }
+  u_value_w_m2k: { mode: max }
+
+
+# ===========================================================================
+# WINDOWS GLAZING
+# ===========================================================================
+
+"feature: windows_glazing=keep_double":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 1.60
+  label: "Windows: keep existing double glazing"
+
+"feature: windows_glazing=replace_triple":
+  cost_eur: 18000
+  duration_days: 10
+  co2_kg: 2400
+  u_value_w_m2k: 0.80
+  label: "Windows: upgrade to triple glazing"
+
+
+# ===========================================================================
+# OUTER DOORS
+# ===========================================================================
+
+"feature: outer_doors_replacement=keep_current":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 2.00
+  label: "Outer doors: keep current"
+
+"feature: outer_doors_replacement=replace":
+  cost_eur: 3500
+  duration_days: 2
+  co2_kg: 280
+  u_value_w_m2k: 1.00
+  label: "Outer doors: replace doors"
+
+
+"feature: outer_doors_material=keep_current":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 0.00
+  label: "Door material: keep current"
+
+"feature: outer_doors_material=replace_to_wood":
+  cost_eur: 1200
+  duration_days: 1
+  co2_kg: -80
+  u_value_w_m2k: 0.00
+  label: "Door material: upgrade to wood"
+
+
+# ===========================================================================
+# FACADE — SURFACE
+# ===========================================================================
+
+"feature: facade_surface=keep_current":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 0.00
+  label: "Facade surface: keep current"
+
+"feature: facade_surface=paint":
+  cost_eur: 4500
+  duration_days: 5
+  co2_kg: 150
+  u_value_w_m2k: 0.00
+  label: "Facade surface: repaint"
+
+
+# ===========================================================================
+# FACADE — INSULATION
+# ===========================================================================
+
+"feature: facade_insulation=keep_current":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 1.47
+  label: "Facade insulation: keep current"
+
+"feature: facade_insulation=add_insulation":
+  cost_eur: 14000
+  duration_days: 12
+  co2_kg: 1800
+  u_value_w_m2k: 0.30
+  label: "Facade insulation: add external insulation"
+
+
+# ===========================================================================
+# FACADE — BRICK APPROACH
+# ===========================================================================
+
+"approach: replace_brick_facade":
+  cost_eur: 35000
+  duration_days: 30
+  co2_kg: 8000
+  u_value_w_m2k: 0.22
+  label: "Facade brick: full replacement"
+
+"approach: keep_current_brick_facade":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 1.47
+  label: "Facade brick: keep current"
+
+
+# ===========================================================================
+# FACADE — BRICK REPLACEMENT PERCENTAGE
+# ===========================================================================
+
+"feature: brick_replacement=0%":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 1.47
+  label: "Brick replacement: 0 %"
+
+"feature: brick_replacement=7.5%":
+  cost_eur: 2500
+  duration_days: 3
+  co2_kg: 200
+  u_value_w_m2k: 1.47
+  label: "Brick replacement: 7.5 %"
+
+"feature: brick_replacement=15%":
+  cost_eur: 4800
+  duration_days: 5
+  co2_kg: 380
+  u_value_w_m2k: 1.47
+  label: "Brick replacement: 15 %"
+
+"feature: brick_replacement=30%":
+  cost_eur: 9000
+  duration_days: 10
+  co2_kg: 720
+  u_value_w_m2k: 1.47
+  label: "Brick replacement: 30 %"
+
+
+# ===========================================================================
+# ROOF
+# ===========================================================================
+
+"feature: roof_replacement=keep_current":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 0.28
+  label: "Roof: keep current"
+
+"feature: roof_replacement=replace":
+  cost_eur: 22000
+  duration_days: 14
+  co2_kg: 3200
+  u_value_w_m2k: 0.20
+  label: "Roof: full replacement"
+
+"feature: roof_insulation=keep_current":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 0.28
+  label: "Roof insulation: keep current"
+
+"feature: roof_insulation=add_insulation":
+  cost_eur: 5500
+  duration_days: 3
+  co2_kg: 420
+  u_value_w_m2k: 0.13
+  label: "Roof insulation: add loft insulation"
+
+
+# ===========================================================================
+# GROUND FLOOR
+# ===========================================================================
+
+"feature: ground_floor_replacement=keep_current":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 0.25
+  label: "Ground floor: keep current"
+
+"feature: ground_floor_replacement=replace":
+  cost_eur: 12000
+  duration_days: 7
+  co2_kg: 1400
+  u_value_w_m2k: 0.20
+  label: "Ground floor: full replacement"
+
+"feature: ground_floor_insulation=keep_current":
+  cost_eur: 0
+  duration_days: 0
+  co2_kg: 0
+  u_value_w_m2k: 0.25
+  label: "Ground floor insulation: keep current"
+
+"feature: ground_floor_insulation=add_insulation":
+  cost_eur: 4000
+  duration_days: 4
+  co2_kg: 320
+  u_value_w_m2k: 0.20
+  label: "Ground floor insulation: add underfloor insulation"
